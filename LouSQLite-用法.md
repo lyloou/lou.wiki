@@ -1,18 +1,18 @@
 ## LouSQLite 使用方法介绍
 
 // 初始化
-```
+``` java
 LouSQLite.init(mContext, MyCallBack.getInstance());
 Phrase phrase = new Phrase("青青子衿，悠悠我心");
 ```
 
 // 插入一个数据到数据库
-```
+``` java
 LouSQLite.insert(MyCallBack.TABLE_PHRASE, phrase);
 ```
 
 // 插入一组数据
-```
+``` java
 List<Phrase> lists =  Arrays.asList(
         new Phrase("窈窕淑女，君子好逑"),
         new Phrase("海上生明月，天涯共此时"),
@@ -23,34 +23,23 @@ LouSQLite.insert(MyCallBack.TABLE_PHRASE, lists);
 ```
 
 // 更新到数据库
-```
+``` java
 LouSQLite.update(MyCallBack.TABLE_PHRASE, phrase, MyCallBack.KEY_PHRASE_ID + "=?", new String[]{phrase.getId()});
 ```
 
 //  查找
-```
+``` java
 List<Phrase> lists = LouSQLite.query(MyCallBack.TABLE_PHRASE, "select * from " + MyCallBack.TABLE_PHRASE, null);
 ```
 
 // 从数据库中删除
-```
+``` java
 LouSQLite.delete(MyCallBack.TABLE_PHRASE, MyCallBack.KEY_PHRASE_ID + "=?", new String[]{phrase.getId()});
 ```
 
 
-## 配置
-```
-package com.lyloou.lou.db;
-
-import android.content.ContentValues;
-import android.database.Cursor;
-import android.database.sqlite.SQLiteDatabase;
-
-import com.lyloou.lou.bean.Phrase;
-
-import java.util.Arrays;
-import java.util.List;
-
+## 数据库配置
+``` java
 /**
  * 类描述：
  * 创建人： Lou
