@@ -1,3 +1,4 @@
+``` java
 //: TestUsp.java
 
 String KEY_FIRST = "FIRST";
@@ -16,3 +17,4 @@ Ulog.d("After First:" + changeFirst);
 //~ result is:
 // first time you get: 22 and 101; 
 // second time you get: 101 and 101;
+```
