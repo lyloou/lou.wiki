@@ -16,8 +16,7 @@ public void onCreate() {
 ``` java
 Usp.getInstance()
 		.putInt(KEY_ARG1, arg1 + 1)
-		.putInt(KEY_ARG2, arg2 - 1)
-		.commit();
+		.putInt(KEY_ARG2, arg2 - 1);
 ```
 
 
@@ -32,6 +31,12 @@ int arg2 = Usp.getInstance().getInt(KEY_ARG2, 0);
 ```
 private static final String KEY_ARG1 = "ARG1";
 ```
+
+#### apply和commit的区别
+> `apply()` was added in 2.3, it commits without returning a boolean indicating success or failure.
+`commit()` returns true if the save works, false otherwise.
+apply() was added as the Android dev team noticed that almost no one took notice of the return value, so apply is faster as it is asynchronous.
+- http://stackoverflow.com/questions/5960678/whats-the-difference-between-commit-and-apply-in-shared-preference
 
 ## 源码链接
 - https://github.com/lyloou/lou/blob/master/loulib/src/main/java/com/lyloou/lou/util/Usp.java
