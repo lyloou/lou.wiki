@@ -16,7 +16,8 @@ public void onCreate() {
 ``` java
 Usp.getInstance()
 		.putInt(KEY_ARG1, arg1 + 1)
-		.putInt(KEY_ARG2, arg2 - 1);
+		.putInt(KEY_ARG2, arg2 - 1)
+		.apply();
 ```
 
 
