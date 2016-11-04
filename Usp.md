@@ -1,3 +1,7 @@
+## 简介
+工具类`Usp`是对数据存储类`SharedPreferences`的封装；
+
+## 用法
 #### 初始化
 在自定义的Application的`onCreate()`重写方法中进行初始化
 ``` java
