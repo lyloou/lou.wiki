@@ -34,8 +34,8 @@ private static final String KEY_ARG1 = "ARG1";
 
 #### apply和commit的区别
 > `apply()` was added in 2.3, it commits without returning a boolean indicating success or failure.
-`commit()` returns true if the save works, false otherwise.
-apply() was added as the Android dev team noticed that almost no one took notice of the return value, so apply is faster as it is asynchronous.
+> `commit()` returns true if the save works, false otherwise.
+> apply() was added as the Android dev team noticed that almost no one took notice of the return value, so apply is faster as it is asynchronous.
 - http://stackoverflow.com/questions/5960678/whats-the-difference-between-commit-and-apply-in-shared-preference
 
 ## 源码链接
