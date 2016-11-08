@@ -1,4 +1,4 @@
-# Usp，数据存储类SharedPreferences的封装
+# Usp，SharedPreferences的封装
 
 
 ## 简介
