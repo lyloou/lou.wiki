@@ -13,8 +13,9 @@ SQLite简介
 |text|文本型|
 |blob|二进制类型|
 
-note:对于图片，音乐，视频等二进制文件，虽然也可以用`blob`来存储，但是更推荐存储其文件路径（[Android 保存图片到SQLite](http://blog.csdn.net/nei504293736/article/details/7306201)）。
-
+note:
+- 对于图片，音乐，视频等二进制文件，虽然也可以用`blob`来存储，但是更推荐存储其文件路径（[Android 保存图片到SQLite](http://blog.csdn.net/nei504293736/article/details/7306201)）。
+- 使用`事务`来保证让一系列的操作要么全部完成，要么一个都不会完成。（《第一行代码》第六章p261）
 
 
 LouSQLite 使用方法介绍
